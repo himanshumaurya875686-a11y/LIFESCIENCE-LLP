@@ -1,0 +1,83 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #f0f4f8; }
+
+body{
+    background-image: url(oip.png.webp);
+    background-repeat:round;
+    background-size: contain;
+}
+
+/* Header */
+header {
+  background: #6d440a;
+  color: #405ef5;
+  padding: 15px 20px;
+  text-align: center;
+}
+nav { display: flex; justify-content: center; gap: 20px; margin-top: 10px; }
+nav a { color: #fff; text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+
+/* Hero */
+.hero {
+  background: url('images/hero.jpg') center/cover no-repeat, rgba(229, 169, 104, 0.6);
+  background-blend-mode: overlay;
+  color: rgb(6, 8, 10);
+  text-align: center;
+  padding: 120px 20px;
+}
+.hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
+.hero p { font-size: 1.3rem; }
+
+/* Sections */
+section { padding: 50px 20px; max-width: 1100px; margin: auto; }
+h2 { text-align: center; margin-bottom: 30px; color: #0d6efd; position: relative; }
+h2::after { content: ""; display: block; width: 60px; height: 3px; background: #0d6efd; margin: 10px auto 0; border-radius: 2px; }
+
+/* About */
+#about {
+  background: url('oip.png.webp') center/cover no-repeat, rgba(255,255,255,0.9);
+  
+  background-blend-mode: lighten;
+  border-radius: 12px;
+  padding: 70px 20px;
+}
+#about p { font-size: 1.1rem; text-align: center; }
+
+/* Services */
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.card {
+  background: url('images/service1.jpg') center/cover no-repeat, #f8f9fa;
+ 
+  background-blend-mode: overlay;
+  color: #100404;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card h3 { margin-bottom: 10px; color: #140404; }
+.card p { color: #1b0b0b; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+
+/* WhatsApp Button */
+.whatsapp-btn {
+  position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; border-radius: 50%; padding: 15px; font-size: 24px; box-shadow: 0 2px 5px rgba(0,0,0,0.3); text-decoration: none; z-index: 1000;
+}
+.whatsapp-btn:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+
+/* Contact */
+#contact p { text-align: center; font-size: 1.1rem; margin-bottom: 20px; }
+iframe { width: 100%; border: 0; border-radius: 8px; height: 300px; }
+
+/* Footer */
+footer { background: #6d440a; color: #fff; text-align: center; padding: 20px; margin-top: 30px; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1rem; }
+  .card { padding: 20px; }
+}
